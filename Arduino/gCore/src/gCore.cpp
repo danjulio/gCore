@@ -218,7 +218,7 @@ bool gCore::gcore_set_wakeup_bit(uint8_t mask, bool en)
 	// Perform a read-modify-write operation
 	if (gcore_get_reg8(GCORE_REG_WK_CTRL, &val)) {
 		if (en) {
-			val | mask;
+			val |= mask;
 		} else {
 			val &= ~mask;
 		}
